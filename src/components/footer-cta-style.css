@@ -1,0 +1,57 @@
+.imgHMcta{
+    width: 250px;
+    text-align: right;
+    position: relative;
+    z-index: 2;
+}
+.ctahm-content{
+    padding-left: 35px;
+}
+.ctaright_img{
+    text-align: right;
+    overflow: hidden;
+}
+.ctahm-overlay{
+    position: relative;
+}
+.ctahm-overlay::before {
+    /* background: red; */
+    content: '';
+    background-image: url(/public/imgs/cta-overlay-cricle-img.png);
+    width: 375px;
+    height: 290px;
+    position: absolute;
+    top: 5px;
+    right: 0;
+    z-index: 1;
+    background-size: 85%;
+    background-repeat: no-repeat;
+    background-position-x: right;
+    background-position-y: bottom;
+}
+.ctahm-content a {
+    margin-top: 20px;
+}
+.ctahm-title {
+    font-size: 40px;
+}
+
+@media only screen  and (max-width: 990px ){
+    .ctaright_img {
+        text-align: center;
+        margin-top: 30px;
+    }
+    .ctahm-content {
+        padding-left: 15px;
+        text-align: center;
+        padding-top: 50px;
+        padding-right: 15px;
+    }
+    .ctahm-content a {
+        margin-top: 40px;
+        margin-bottom: 20px;
+    }
+    .btn-rgit{
+        font-weight: 600;
+    }
+}

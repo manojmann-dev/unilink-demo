@@ -1,0 +1,36 @@
+a.nav-link{
+    font-weight: 600;
+    color: #000000;
+}
+.logo-img{
+    width:250px;
+}
+.navbar {
+    background-color: #0c2404;
+}
+a.nav-link{
+    color: #ffffff;
+}
+#navMenu .nav-item .nav-link:focus, #navMenu .nav-item .nav-link:hover {
+    color:  #f4d15b;
+}
+#navMenu .btn-outline-primary{
+    color: #ffffff;
+    border-color: #ffffff;
+}
+#navMenu .btn-outline-primary:hover {
+    color: #000000;
+    background-color: #f4d15b;
+    border-color: #f4d15b;
+}
+#navMenu .btn-primary{
+    color: #000000;
+}
+#navMenu .btn-primary:hover{
+    background-color: #ffffff;
+    color: #000000;
+    
+}
+.navbar-toggler {
+    background: #f4d15b;
+}

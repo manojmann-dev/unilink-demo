@@ -1,0 +1,11 @@
+@media only screen and (max-width: 990px) {
+    .headerWrapper > div.headerBox{
+        text-align: center;
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+    .hm-hdBtn{
+        font-weight: 600;
+        margin-top: 30px !important;
+    }
+}
